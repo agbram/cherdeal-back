@@ -96,4 +96,5 @@ Cliente cria pedido
 → Confeiteiras enviam propostas  
 → Cliente compara e escolhe  
 → Pedido é realizado  
-→ Avaliação final
+→ Avaliação final 
+ ✅
