@@ -97,3 +97,4 @@ Cliente cria pedido
 → Cliente compara e escolhe  
 → Pedido é realizado  
 → Avaliação final
+ ✅
